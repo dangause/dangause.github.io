@@ -30,12 +30,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "projects-astro-buddy",
-          title: 'astro buddy',
-          description: "A quasar specific question answering tool",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/astro_buddy.html";
-            },},{id: "projects-cataclysmic-variables",
+        },{id: "projects-cataclysmic-variables",
           title: 'cataclysmic variables',
           description: "An observational research project to study cataclysmic variables at the City College of San Francisco.",
           section: "Projects",handler: () => {
