@@ -13,9 +13,6 @@ github_repos:
   - name: dangause/hrs-botany
     language: Jupyter Notebook
     description: Predicting where tree species are absent using hyperspectral satellite imagery, for a California Academy of Sciences research project.
-  - name: dangause/astro-buddy
-    language: Python
-    description: A question-answering web app for quasar research, built on recent arXiv papers.
   - name: dangause/qso-cv
     language: Jupyter Notebook
     description: Data preparation and baseline models for classifying broad absorption line quasars in SDSS spectra.
